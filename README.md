@@ -8,7 +8,13 @@ faltar com DeepL ou Google, recompila os `.ff` e gera um instalador `.exe` para 
 
 > **Nenhum arquivo do jogo vem neste repositório.** Você precisa ter o CoD4 e o Modern Warfare Remastered.
 
-## Download
+## Só quer jogar em português?
+
+Baixe o instalador da tradução pronta em
+[Tradução PT-BR do Call of Duty 4](https://github.com/Caikera94/mw1-translation-studio/releases/tag/traducao-v1.0).
+Ele traduz a campanha e também restaura o inglês original.
+
+## Download do Studio
 
 Baixe o `MW1 Translation Studio.exe` pronto na página de
 [Releases](https://github.com/Caikera94/mw1-translation-studio/releases). Não precisa instalar o Python para usar o
