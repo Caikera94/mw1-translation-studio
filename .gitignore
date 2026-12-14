@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Configuração local (contém a chave da API do DeepL: NUNCA versionar) ---
+cod4_studio_config.json
+cod4_studio_config.json.bak
+*.tmp
+glossario_deepl.tsv
+
+# --- Arquivos do jogo e dados gerados pelo Studio ---
+*.ff
+translation/
+legendas_MWR_*.txt
+OAT/
+FF_Recompilados/
+Pacote_Instalador/
+dist/
+backups/
+*.dat
+*.corrompido_*.json
+
+# --- Logs ---
+studio_crash_report.log
+install_crash.log
+
+# --- Studio compilado pelo "Compilar Studio EXE.bat" ---
+/MW1 Translation Studio.exe
+build_studio/
